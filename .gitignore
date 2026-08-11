@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Node / frontend
+node_modules/
+dist/
+.env
+!.env.example
+
+# OS
+.DS_Store
+
+# Generator model caches / large local artifacts
+generator/video/MuseTalk/
+*.wav
+!demo/fixtures/*.wav
