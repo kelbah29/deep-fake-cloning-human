@@ -19,3 +19,4 @@ dist/
 generator/video/MuseTalk/
 *.wav
 !demo/fixtures/*.wav
+.vercel
